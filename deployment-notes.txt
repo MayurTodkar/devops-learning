@@ -1,0 +1,4 @@
+Deployment configuration notes
+Docker deployment using containers
+Nginx reverse proxy configuration
+Docker Compose deployment
